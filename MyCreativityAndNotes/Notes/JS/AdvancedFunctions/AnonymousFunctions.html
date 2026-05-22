@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="document.querySelector('#button1').innerText = sum(2, 2)">2 + 2 =</button>
+    <button id="button1">?</button>
+    <script>
+        // Anonymous functions are functions that do not have a name, they are often used as arguments to other functions or as immediately invoked function expressions (IIFE) for example:
+        let sum = function(num1, num2){
+            return num1 + num2
+        }
+        let sumof3numbers = function(num1, num2, sumof2numbers){
+            return num1 + num2 + sumof2numbers
+        }
+        console.log(sumof3numbers(1,3,sum(8,7)))
+    </script>
+</body>
+</html>

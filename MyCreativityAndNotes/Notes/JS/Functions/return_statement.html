@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function GenerateRandomMove() {
+        let random = Math.random();
+        let randomMove = random * 3;
+
+        return randomMove;
+      }
+      console.log(GenerateRandomMove());
+      console.log(GenerateRandomMove());
+      console.log(GenerateRandomMove());
+      console.log(GenerateRandomMove());
+      console.log(GenerateRandomMove());
+
+
+      function determineDrivingStatus() {
+        let age = "abc" - 3
+        let status
+        if (age === undefined){
+            return 'mazak chal rha he?'
+        }
+        if (age > 18){
+            return 'you can drive'
+        }else{
+            return 'use a ByCycle'
+        }
+      }
+      console.log(determineDrivingStatus());
+    </script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="shwoing2"></p>
+    <p id="showing"></p>
+    <button id="grewup">Click me</button>
+ <script>
+    let multiply = function(num1, num2) {
+        return num1 * num2;
+    }
+    document.querySelector('#showing').innerText = `${multiply(5, 6)}`; 
+    let multiplytwice = function(num1, num2, multiplyof2numbers) {
+        return num1 * num2 * multiplyof2numbers;
+    }
+    document.querySelector('#shwoing2').innerText = `${multiplytwice(5, 6, 2)}`; 
+    document.querySelector('#grewup').addEventListener('click', event => {
+        setTimeout(() => {
+            document.querySelector('#grewup').style.fontSize = '200%';
+        }, 2000);
+    });
+    // here is a number summer that sums the numbers in the array
+    let numbers = [1, 2, 3, 4, 5];
+    let sum = 0;
+    numbers.forEach(num => {
+        sum += num;
+    });
+    console.log(sum); // Output: 15
+ let squres = numbers.map(num => num * num);
+ console.log(squres); // Output: [1, 4, 9, 16, 25]
+ </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // Array methods are built-in functions that can be called on arrays to perform various operations. Some common array methods include:
+        // filter: creates a new array with all elements that pass the test implemented by the provided function.
+        const array = [1, 2, 3, 4, 5];
+        let oddNumbers = array.filter((num, index) => {
+            if (num % 2 === 1) {
+                return true;
+            }else {
+                return false;
+            }
+        }); // Output: [1, 3, 5]
+        // we can skip using if-else statement and directly return the condition result as a boolean value
+        // let oddNumbers = array.filter((num, index) => num % 2 === 1); 
+        // console.log(oddNumbers);
+        // Output: [1, 3, 5]
+        console.log(oddNumbers); // Output: [1, 3, 5]
+        let evenNumbers = array.filter((num, index) => {
+            if (num % 2 === 0) {
+                return true;
+            }else {
+                return false;
+            }
+        }); // Output: [2, 4]
+        console.log(evenNumbers);
+        // we can skip using if-else statement and directly return the condition result as a boolean value
+        // let evenNumbers = array.filter((num, index) => num % 2 === 0); Output: [2, 4]
+        // console.log(evenNumbers); Output: [2, 4]
+
+        //----------------------------------------------------------------
+
+        // map: creates a new array with the results of calling a provided function on every element in the calling array.
+        let squaredNumbers = array.map((num, index) => {
+            return num * num;
+        }); // Output: [1, 4, 9, 16, 25]
+        console.log(squaredNumbers); // Output: [1, 4, 9, 16, 25]
+        // we can skip using return statement and directly return the result of the expression
+        // let squaredNumbers = array.map((num, index) => num * num); Output: [1, 4, 9, 16, 25]
+        // console.log(squaredNumbers); Output: [1, 4, 9, 16, 25]
+    </script>
+</body>
+</html>

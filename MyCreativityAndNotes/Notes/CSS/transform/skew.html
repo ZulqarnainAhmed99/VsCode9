@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> transform </title>
+    <!-- if the scale is 0, it will be disappear from screen. and if scale is 1, it means its size.
+    and if its 2 it means twice of its original size -->
+    <style>
+        #box1{
+            top: 50px;
+            left: 150px;
+            position: relative;
+            background-color: greenyellow;
+            height: 150px;
+            width: 200px;
+            border: 2px solid black;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            transition: all 2s ease-in;
+        }
+        #box2{
+            top: 50px;
+            left: 150px;
+            position: relative;
+            background-color: greenyellow;
+            height: 150px;
+            width: 150px;
+            border: 2px solid black;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            visibility: hidden;
+        }
+        #box1:hover{
+            transform: skew(50deg)
+        }
+    </style>
+</head>
+<body>
+    <div id="box1">Manahil while Maths lecture</div>
+    <div id="box2">i can rotate</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+#Calculator {
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  width: 450px;
+  height: 325px;
+  background-color: #2d2d30;
+  border-radius: 20px;
+  display: inline;
+  border: 5px solid #3c3c3c;
+  width: 450px;
+  height: 325px;
+  background-color: gray;
+  border-radius: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center; 
+}
+button {
+  height: 62.5px;
+  width: 62.5px;
+  margin: 2px;
+  border-radius: 50px;
+  border: 0px;
+  background-color: yellow;
+  font-weight: 700;
+  font-size: 20px;
+}
+.button_container {
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: center;
+}
+#input_bar {
+  height: 50px;
+  width: 93.5%;
+  margin: 20px 15px 20px 15px;
+  border-radius: 10px;
+  border: 2px solid #222;
+  font-size: 30px;
+}
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+.input_container {
+  width: 300px;
+}
+.solar_power {
+  border: 1px solid black;
+  margin-left: 25px;
+  height: 50px;
+  background-color: rgb(10, 15, 30);
+  width: 100px;
+  border-radius: 5px;
+}

@@ -1,0 +1,11 @@
+body{font-family: Arial, Helvetica, sans-serif; background:#f4f7fb; color:#222;}
+.container{max-width:520px;margin:40px auto;padding:20px;background:#fff;border-radius:8px;box-shadow:0 4px 14px rgba(20,30,50,0.08);text-align:center}
+h1{margin-top:0}
+.scoreboard{display:flex;justify-content:space-between;gap:12px;margin:16px 0;font-size:18px}
+.innings{flex:1;padding:8px;border-radius:6px;background:#f7fafc;border:1px solid #edf2f7}
+.controls{margin:12px 0}
+button{padding:10px 18px;font-size:16px;margin:0 6px;border-radius:6px;border:1px solid #2b6cb0;background:#3182ce;color:#fff;cursor:pointer}
+button#reset{background:#e53e3e;border-color:#c53030}
+.logs{display:flex;gap:12px;margin-top:12px}
+.log{flex:1;max-height:260px;overflow:auto;text-align:left;border:1px solid #eee;padding:8px;border-radius:6px;background:#fff}
+.log p{margin:6px 0;padding:6px;border-radius:4px;background:#f7fafc}

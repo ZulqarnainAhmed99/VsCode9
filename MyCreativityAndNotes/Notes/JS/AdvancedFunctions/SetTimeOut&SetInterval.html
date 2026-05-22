@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // setTimeout is a function that allows us to execute a function after a specified time in milliseconds (1000 milliseconds = 1 second)
+        let alarm = () => {
+            console.log("Wake up!")
+        }
+        let timeoutId = setTimeout(alarm, 10000);
+        clearTimeout(timeoutId) // this will stop the timeout function from executing after a specified time if you call it before the timeout is executed
+        let alaram2 = () => {
+            console.log(`Wake up again! ${new Date().toLocaleTimeString()}`)
+        }
+        // setInterval is a function that allows us to execute a function repeatedly after a specified time in milliseconds (1000 milliseconds = 1 second)
+        let intervalId = setInterval(alaram2, 2000);
+        setTimeout(() => {
+            clearInterval(intervalId) // this will stop the interval function from executing repeatedly after a specified time if you call it before the interval is executed
+        }, 10000);
+        // clearInterval(intervalId) // this will stop the interval function from executing repeatedly after a specified time if you call it before the interval is executed
+    </script>
+</body>
+</html>

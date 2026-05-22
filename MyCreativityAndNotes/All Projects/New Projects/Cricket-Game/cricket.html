@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="cricket.css" />
+    <title>if-else & Boolean</title>
+  </head>
+  <body>
+    <h1>Bat Ball Stump</h1>
+    <button
+      onclick="
+    var RandomNumber = Math.random() *3
+    var computerchoice;
+    if (RandomNumber > 0 && RandomNumber <= 1) {
+    computerchoice = 'Bat' 
+    }else if (RandomNumber > 1 && RandomNumber <= 2){
+        computerchoice = 'Ball'
+    }else{
+        computerchoice = 'Stump'
+    }
+
+    var resultMsg;
+    if (computerchoice === 'Ball') {
+        resultMsg = 'User Won.';
+    }else if(computerchoice === 'Bat') {
+        resultMsg = `It's a tie`
+    }else{
+        resultMsg = `Computer Won`
+    }
+
+    alert(`You have Choosen Bat. Computer Choice is ${computerchoice} and ${resultMsg}`)
+    "
+    >
+      Bat
+    </button>
+    <button
+      onclick="
+    var RandomNumber = Math.random() *3
+    var computerchoice;
+    if (RandomNumber > 0 && RandomNumber <= 1) {
+    computerchoice = 'Bat' 
+    }else if (RandomNumber > 1 && RandomNumber <= 2){
+        computerchoice = 'Ball'
+    }else{
+        computerchoice = 'Stump'
+    }
+
+    var resultMsg;
+    if (computerchoice === 'Ball') {
+        resultMsg = `it's a tie.`;
+    }else if(computerchoice === 'Bat') {
+        resultMsg = `Computer Won`
+    }else{
+        resultMsg = `User Won`
+    }
+
+    alert(`You have Choosen Ball. Computer Choice is ${computerchoice} and ${resultMsg}`)
+    "
+    >
+      Ball
+    </button>
+    <button
+      onclick="
+    let RandomNumber = Math.random() *3
+    let computerchoice;
+    if (RandomNumber > 0 && RandomNumber <= 1) {
+    computerchoice = 'Bat' 
+    }else if (RandomNumber > 1 && RandomNumber <= 2){
+        computerchoice = 'Ball'
+    }else{
+        computerchoice = 'Stump'
+    }
+
+    var resultMsg;
+    if (computerchoice === 'Ball') {
+        resultMsg = `Computer Won.`;
+    }else if(computerchoice === 'Bat') {
+        resultMsg = `User Won`
+    }else{
+        resultMsg = `It's a tie`
+    }
+
+    alert(`You have Choosen Stump. Computer Choice is ${computerchoice} and ${resultMsg}`)
+    "
+    >
+      Stump
+    </button>
+  </body>
+</html>

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Calculator</title>
+  </head>
+  <body>
+    <div id="Calculator">
+      <div class="input_container">
+        <input type="text" id="input_bar" readonly />
+      </div>
+      <div class="solar_power">
+        
+      </div>
+      <div class="button_container">
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay = '';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          C
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '1';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          1
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '2';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          2
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '+';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          +
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '3';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          3
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '4';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          4
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '-';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          -
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '5';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          5
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '6';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          6
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '*';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          ×
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '7';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          7
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '8';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          8
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '/';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          /
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = eval(CurrentDisplay);
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          =
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '9';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          9
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '0';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          0
+        </button>
+        <button
+          onclick="
+            CurrentDisplay = CurrentDisplay + '.';
+            document.querySelector('#input_bar').value = CurrentDisplay;
+          "
+        >
+          .
+        </button>
+      </div>
+    </div>
+    <script>
+      let CurrentDisplay = "";
+      document.querySelector("#input_bar").value = CurrentDisplay;
+    </script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <script src="index.js"></script>
+    <title>Cricket</title>
+  </head>
+  <body>
+    <div>
+      <header>
+        <h1>Bat Ball Stump Game</h1>
+      </header>
+      <main>
+        <button onclick="playgame('Bat')">Bat</button>
+        <button onclick="playgame('Ball')">Ball</button>
+        <button onclick="playgame('Stump')">Stump</button>
+        <div class="div1">
+          <button onclick="ClearHere()">Clear</button>
+        </div>
+      </main>
+      <footer>
+        <div class="result_holder">
+          <h2 id="result">Make Your Move!</h2>
+          <h2 id="scores">Won: 0 | Tied: 0 | Lost: 0</h2>
+        </div>
+        <h3>How To Play:-</h3>
+        <ul>
+          <li>Bat beats Ball</li>
+          <li>Ball beats Stump</li>
+          <li>Stump beats Bat</li>
+        </ul>
+      </footer>
+    </div>
+  </body>
+</html>

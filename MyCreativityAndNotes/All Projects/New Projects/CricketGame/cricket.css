@@ -1,0 +1,17 @@
+body{
+    text-align: center;
+}
+.choice-button{
+    height: 110px;
+    width: 130px;
+    margin: 2px;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.image-button{
+    height: 100px;
+}
+.reset{
+    cursor: pointer;
+}
