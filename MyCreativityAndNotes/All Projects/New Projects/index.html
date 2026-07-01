@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button
+      id="closit"
+      onclick="
+        clicks.click++;
+        localStorage.setItem('Myclicks', JSON.stringify( clicks.click));
+        document.querySelector('#closit').innerText = clicks.click;
+      "
+    >
+      Click me
+    </button>
+    <button onclick="clicks.click = 0;
+    document.querySelector('#closit').innerText = '0' "
+    >Clear Clicks</button>
+
+    <script>
+      let savedvalue = localStorage.getItem("Myclicks");
+      let clicks = {
+        click: savedvalue,
+      };
+    </script>
+  </body>
+</html>

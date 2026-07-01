@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            background-color: aqua;
+            border-radius: 5px;
+            height: 40px;
+            width: 70px;
+
+            transition-property: all;
+            transition-duration: 2s;
+            transition-timing-function: ease-in;
+            transition-delay: 0s;
+            /*transition: all 2s ease-in 1s;*/
+        }
+        #box:hover{
+            background-color: rgb(255, 0, 0);
+            width: 150px;
+        }
+    </style>
+</head>
+<body>
+    <button id="box">WOW!!!!</button>
+</body>
+</html>

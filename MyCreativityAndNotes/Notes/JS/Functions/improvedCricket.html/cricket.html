@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="cricket.css" />
+    <title>Reworked and Improved cricket project</title>
+  </head>
+  <body>
+    <h1>Bat Ball Stump</h1>
+    <button
+      onclick="
+     let computerchoice = generatecomputerchoice();
+     let resultMsg = getresult('Bat', computerchoice );
+     showresult('Bat', computerchoice, resultMsg)
+    "
+    >
+      Bat
+    </button>
+    <button
+      onclick="
+     computerchoice = generatecomputerchoice();
+     resultMsg = getresult('Ball', computerchoice );
+     showresult('Ball', computerchoice, resultMsg)
+    "
+    >
+      Ball
+    </button>
+    <button
+      onclick="
+      computerchoice = generatecomputerchoice();
+      resultMsg = getresult('Stump', computerchoice );
+      showresult('Stump', computerchoice, resultMsg)
+    "
+    >
+      Stump
+    </button>
+
+    <script>
+      let score = {
+        win: 0,
+        Lose: 0,
+        tie: 0,
+      };
+
+      let RandomNumber;
+      function generatecomputerchoice() {
+        RandomNumber = Math.random() * 3;
+        if (RandomNumber > 0 && RandomNumber <= 1) {
+          return "Bat";
+        } else if (RandomNumber > 1 && RandomNumber <= 2) {
+          return "Ball";
+        } else {
+          return "Stump";
+        }
+      }
+
+      function getresult(usermove, computermove) {
+        if (usermove === "bat") {
+          if (computermove === "Ball") {
+            return "User Won.";
+          } else if (computermove === "Bat") {
+            return `It's a tie`;
+          } else {
+            return `Computer Won`;
+          }
+        } else if (usermove === "ball") {
+          if (computermove === "Ball") {
+            return `it's a tie.`;
+          } else if (computermove === "Bat") {
+            return `Computer Won`;
+          } else {
+            return `User Won`;
+          }
+        } else {
+          if (computermove === "Ball") {
+            return `Computer Won.`;
+          } else if (computermove === "Bat") {
+            return `User Won`;
+          } else {
+            return `It's a tie`;
+          }
+        }
+      }
+      function showresult(usermove, computermove, result) {
+        alert(
+          `You have Choosen ${usermove}. Computer Choice is ${computermove} and ${result}`
+        );
+      }
+    </script>
+  </body>
+</html>

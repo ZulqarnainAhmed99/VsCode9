@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Animation styles */
+        #box{
+            background-color: blueviolet;
+            height: 100px;
+            width: 100px;
+            border: 2px solid black;
+            border-radius: 5px;
+            position: relative;
+            top: 10px;
+            left: 10px;
+
+            animation-name: papajohns;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 1s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+            /*animation: papajohns 4s ease-in-out 1s infinite alternate ;*/
+        }
+        /* The @keyframes rule is used to define the animation, it specifies the name of the animation and the keyframes that define the animation, for example: */
+        @keyframes papajohns {
+            0%{left: 0px;}
+            50%{top: 200px;}
+            100%{left: 500px;}
+        }
+    </style>
+</head>
+<body>
+    <div id="box">box</div>
+</body>
+</html>

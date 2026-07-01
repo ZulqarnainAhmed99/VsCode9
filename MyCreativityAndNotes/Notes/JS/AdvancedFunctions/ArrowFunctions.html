@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // We can also skip the "function" keyword and use "=>" instead to create a function, this is called an arrow function for example:
+        let sum = (num1, num2) => {
+            return num1 + num2
+        }
+        console.log(sum(9,8))
+        // We can also skip the parentheses if there is only 1 parameter. for example:
+        let square = num1 => {
+            return num1 * num1
+        }
+        console.log(square(7))
+        // We can also skip "{}" and "return" if the function only has one line of code. for example: 
+        let square2 = num1 => num1 * num1
+        console.log(square2(7))
+    </script>
+</body>
+</html>

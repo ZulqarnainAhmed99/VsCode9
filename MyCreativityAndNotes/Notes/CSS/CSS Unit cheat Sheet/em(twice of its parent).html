@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em</title>
+    <style>
+        /* if the em is 1 so it will be size of its parent.
+         and if its 2em its size is twice of its parent */
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        #first{
+            height: 100px;
+            width: 200px;
+            font-size: 25px;
+            background-color: chocolate;
+        }
+        #second{
+            height: 60%;
+            width: 50%;
+            font-size: 2em;
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <div id="first">
+        first
+        <div id="second">
+            second
+        </div>
+    </div>
+</body>
+</html>

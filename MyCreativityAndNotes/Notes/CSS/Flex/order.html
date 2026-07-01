@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* order is used like if i need item 4 in the place of item1 
+        so for that i will put order: 1; in the command of item 4*/
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        #container{
+            padding: 10px;
+            margin: 20px;
+            height: 600px;
+            width: 600px;
+            border: 2px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: floralwhite;
+        }
+        h1{
+            text-align: center;
+        }
+        .box{
+            height: 75px;
+            width: 75px;
+            border: 3px solid black;
+            margin: 5px;
+            background-color: blanchedalmond;
+        }
+        #box1{background-color: aqua;
+        order: 3;}
+        #box2{background-color: blue;
+        order: 2;}
+        #box3{background-color: red;
+        order: 4;}
+        #box4{background-color: yellow;
+        order: 1;}
+    </style>
+</head>
+<body>
+    <h1 id="header">Flex</h1>
+    <div id="container">
+        <div id="box1" class="box">Flex Item 1</div>
+        <div id="box2" class="box">Flex Item 2</div>
+        <div id="box3" class="box">Flex Item 3</div>
+        <div id="box4" class="box">Flex Item 4</div>
+    </div>
+</body>
+</html>

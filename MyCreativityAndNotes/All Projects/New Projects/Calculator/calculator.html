@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="calculator.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="calculator">
+      <input type="text" id="input" readonly />
+      <div id="button-container">
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = '';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          C
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '1';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          1
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '2';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          2
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '+';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          +
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '3';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          3
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '4';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          4
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '-';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          -
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '5';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          5
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '6';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          6
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '*';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          *
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '7';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          7
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '8';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          8
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '/';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          /
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        let result = eval(CurrentDisplay);
+        CurrentDisplay = result
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          =
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '9';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          9
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '0';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          0
+        </button>
+        <button
+          class="insidebutton"
+          onclick="
+        CurrentDisplay = CurrentDisplay + '.';
+        document.querySelector('#input').value = CurrentDisplay;
+        "
+        >
+          .
+        </button>
+      </div>
+    </div>
+  </body>
+  <script>
+    let CurrentDisplay = "";
+    document.querySelector("#input").value = CurrentDisplay;
+  </script>
+</html>

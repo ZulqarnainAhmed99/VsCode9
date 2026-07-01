@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Reworked and Improved cricket project</title>
+    <style>
+      body {
+        text-align: center;
+        background: greenyellow;
+        font-family: Arial, sans-serif;
+      }
+      button {
+        background-color: yellowgreen;
+        border-radius: 5px;
+        padding: 5px 7.5px;
+        margin: 15px;
+        height: 45px;
+        width: 100px;
+        transition: 0.25s ease-in-out;
+        cursor: progres;
+      }
+      #result-display {
+        margin-top: 20px;
+        font-size: 18px;
+        color: darkblue;
+      }
+      #Scoreboard {
+        font-size: 25px;
+        margin: 10px;
+      }
+      button:hover {
+        background-color: greenyellow;
+        transform: translateY(-5px);
+      }
+      button:active {
+        background-color: rgb(74, 97, 211);
+        transform: translateY(2px);
+      }
+      h1 {
+        font-weight: 700;
+        font-size: 3rem;
+        letter-spacing: 2px;
+        text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Rock Paper Scissors</h1>
+    <button onclick="playRound('Rock')">Rock</button>
+    <button onclick="playRound('Paper')">Paper</button>
+    <button onclick="playRound('Scissors')">Scissors</button>
+    <button onclick="resetGame()">Reset</button>
+
+    <div id="result-display">Make your move!</div>
+    <div id="Scoreboard">Wins: 0 | Losses: 0 | Ties: 0</div>
+
+    <script>
+      let score = JSON.parse(localStorage.getItem("Score")) || {
+        win: 0,
+        lost: 0,
+        tie: 0,
+      };
+
+      function generatecomputerchoice() {
+        const choices = ["Rock", "Paper", "Scissors"];
+        return choices[Math.floor(Math.random() * 3)];
+      }
+
+      function getresult(user, computer) {
+        if (user === computer) {
+          score.tie++;
+          return "It's a tie";
+        }
+        if (
+          (user === "Rock" && computer === "Scissors") ||
+          (user === "Paper" && computer === "Rock") ||
+          (user === "Scissors" && computer === "Paper")
+        ) {
+          score.win++;
+          return "User Won";
+        } else {
+          score.lost++;
+          return "Computer Won";
+        }
+      }
+
+      function showresult(user, computer, result) {
+        localStorage.setItem("Score", JSON.stringify(score));
+        document.getElementById(
+          "result-display"
+        ).innerText = `You chose: ${user} | Computer chose: ${computer} | Result: ${result}`;
+        document.getElementById(
+          "Scoreboard"
+        ).innerText = `Wins: ${score.win} | Losses: ${score.lost} | Ties: ${score.tie}`;
+      }
+
+      function playRound(choice) {
+        const computer = generatecomputerchoice();
+        const result = getresult(choice, computer);
+        showresult(choice, computer, result);
+      }
+
+      function resetGame() {
+        score = { win: 0, lost: 0, tie: 0 };-
+        localStorage.removeItem("Score");
+        document.getElementById("result-display").innerText = "Make your move!";
+        document.getElementById("Scoreboard").innerText =
+        "Wins: 0 | Losses: 0 | Ties: 0";
+      }
+      function updateScoreboard() {
+        document.getElementById(
+          "Scoreboard"
+        ).innerText = `Wins: ${score.win} | Losses: ${score.lost} | Ties: ${score.tie}`;
+      }
+
+      document.getElementById("result-display").innerText = "Make your move!";
+      updateScoreboard(); // This brings back the saved score on refresh
+    </script>
+  </body>
+</html>

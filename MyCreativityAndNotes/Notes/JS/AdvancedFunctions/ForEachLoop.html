@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const array = [1, 2, 3, 4, 5];
+      // we can convert this:
+      for (let i = 0; i < array.length; i++) {
+        console.log(array[i]);
+      }
+      // into this:
+      array.forEach((num) => {
+        console.log(num);
+      });
+      // For each Loop is used to make loops easier to write and read. It is a method that can be called on arrays, and it takes a callback function as an argument. The callback function is executed for each element in the array, and it can take three arguments: the current element, the index of the current element, and the array itself.
+      // but for each loop is not used for breaking out of the loop, if you want to break out of the loop you can use for loop or while loop. Also it Does not supports continue and break statements, if you call break or return in will act as continue and will not break the loop. For example:
+      array.forEach((num) => {
+        if (num === 3) {
+          return; // This will act as continue and will not break the loop
+        }
+        console.log(num);
+      });
+      // but if used for each for the same array, this will happen:
+      array.forEach((num) => {
+        if (num === 3) {
+          return; // This will cause an error because break is not supported in forEach
+        }
+        console.log(num);
+      });
+    </script>
+  </body>
+</html>

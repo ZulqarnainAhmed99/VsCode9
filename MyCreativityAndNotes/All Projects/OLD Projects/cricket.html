@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>zain ka code</title>
+    <style>
+      body {
+        text-align: center;
+        background-color: yellow;
+        color: black;
+      }
+      button {
+        height: 50px;
+        width: 75px;
+        background-color: blueviolet;
+        border: 2px solid black;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Rock Paper Scissors Game</h1>
+    <button
+      onclick="
+      generator();
+    
+    let resultMsg;
+    if (ComputerChoice === 'Paper') {
+      resultMsg =`Computer Won`
+    }else if (ComputerChoice === 'Rock'){
+      resultMsg =`It's a tie`
+    }else {
+      resultMsg =`User Won`
+    }
+
+    alert(`You have choosen Rock. Computer Choise is ${ComputerChoice}. ${resultMsg}`)
+    
+    "
+    >
+      Rock
+    </button>
+    <button
+      onclick="
+      generator();
+    if (ComputerChoice === 'Paper') {
+      resultMsg =`It's a Tie`
+    }else if (ComputerChoice === 'Scissors'){
+      resultMsg =`Computer Won`
+    }else {
+      resultMsg =`User Won`
+    }
+
+    alert(`You have choosen Paper. Computer Choise is ${ComputerChoice}. ${resultMsg}`)
+    
+    "
+    >
+      Paper
+    </button>
+    <button
+      onclick="
+      generator();
+    if (ComputerChoice === 'Rock') {
+      resultMsg =`Computer Won`
+    }else if (ComputerChoice === 'Paper'){
+      resultMsg =`User Won`
+    }else {
+      resultMsg =`It's a Tie`
+    }
+
+    alert(`You have choosen Scissors. Computer Choise is ${ComputerChoice}. ${resultMsg}`)
+    "
+    >
+      Scissors
+    </button>
+
+    <script>
+      let ComputerChoice;
+      function generator() {
+        let randomNumber = Math.random() * 3;
+        if (randomNumber > 0 && randomNumber <= 1) {
+          ComputerChoice = "Rock";
+        } else if (randomNumber > 1 && randomNumber <= 2) {
+          ComputerChoice = "Paper";
+        } else {
+          ComputerChoice = "Scissors";
+        }
+      }
+    </script>
+  </body>
+</html>

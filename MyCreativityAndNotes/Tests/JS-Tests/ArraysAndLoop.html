@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let arr = [1,2,3,4,5,6,7,8,9,10,11]
+        arr.push(7);
+        console.log(arr)
+        arr.unshift(4);
+        console.log(arr)
+
+        function getelement(arr, num) {
+            return arr[num - 1]
+        }
+        arr = [1,2,3,4,5,6,7,8,9,10,11,12,13]
+        console.log(13)
+        let i = 0
+        while(i <= 25){
+            if (i % 2 == 0) {
+                break
+            }
+            console.log(i)
+            i++
+        }
+        function arrCopy(arr2) {
+            return arr.slice(0, arr.length) 
+        }
+        let arr2 = [1,2,3,4,5,6,7]
+        let arr3 = arrCopy(arr)
+        console.log(arr2)
+        arr3[0] = null
+        console.log(arr3)
+    </script>
+</body>
+</html>
